@@ -1,0 +1,11 @@
+.home
+.npm-cache
+.xdg
+node_modules
+netlify
+.netlify
+src 2
+public 2
+public.zip
+supabase 2
+*.zip

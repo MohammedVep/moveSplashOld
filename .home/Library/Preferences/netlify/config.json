@@ -1,0 +1,16 @@
+{
+	"telemetryDisabled": false,
+	"cliId": "fee18e85-1f50-4147-8307-7521c09376e6",
+	"userId": "69173f4faad5ac4d87994e01",
+	"users": {
+		"69173f4faad5ac4d87994e01": {
+			"id": "69173f4faad5ac4d87994e01",
+			"name": "Mohammed Vepari",
+			"email": "mvepari@algomau.ca",
+			"auth": {
+				"token": "nfc_NV8pgUJfg1eSQoyGPC6Tx6SvaRNxFV2gd65f",
+				"github": {}
+			}
+		}
+	}
+}

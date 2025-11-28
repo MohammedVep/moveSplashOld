@@ -1,0 +1,37 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.1.0
+2 info using node@v23.8.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.netlify/plugins/.npmrc
+5 silly config load:file:/Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.home/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @netlify/plugin-nextjs@5.14.7
+8 verbose argv "install" "--no-progress" "--no-audit" "--no-fund" "--save-exact" "@netlify/plugin-nextjs@5.14.7"
+9 verbose logfile logs-max:10 dir:/Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.home/.npm/_logs/2025-11-28T15_43_22_637Z-
+10 verbose logfile /Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.home/.npm/_logs/2025-11-28T15_43_22_637Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest @netlify/plugin-nextjs@5.14.7
+16 silly packumentCache full:https://registry.npmjs.org/@netlify%2fplugin-nextjs cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/npm 221ms
+18 http fetch GET 200 https://registry.npmjs.org/@netlify%2fplugin-nextjs 275ms (cache miss)
+19 silly packumentCache full:https://registry.npmjs.org/@netlify%2fplugin-nextjs set size:undefined disposed:false
+20 silly placeDep ROOT @netlify/plugin-nextjs@5.14.7 OK for: netlify-local-plugins@1.0.0 want: 5.14.7
+21 silly reify moves {}
+22 http cache @netlify/plugin-nextjs@https://registry.npmjs.org/@netlify/plugin-nextjs/-/plugin-nextjs-5.14.7.tgz 0ms (cache hit)
+23 silly tarball no local data for @netlify/plugin-nextjs@https://registry.npmjs.org/@netlify/plugin-nextjs/-/plugin-nextjs-5.14.7.tgz. Extracting by manifest.
+24 http fetch GET 200 https://registry.npmjs.org/@netlify/plugin-nextjs/-/plugin-nextjs-5.14.7.tgz 157ms (cache miss)
+25 silly ADD node_modules/@netlify/plugin-nextjs
+26 verbose cwd /Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.netlify/plugins
+27 verbose os Darwin 25.1.0
+28 verbose node v23.8.0
+29 verbose npm  v11.1.0
+30 notice
+30 notice New minor version of npm available! 11.1.0 -> 11.6.4
+30 notice Changelog: https://github.com/npm/cli/releases/tag/v11.6.4
+30 notice To update run: npm install -g npm@11.6.4
+30 notice  { force: true, [Symbol(proc-log.meta)]: true }
+31 verbose exit 0
+32 info ok

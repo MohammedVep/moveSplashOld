@@ -1,0 +1,19 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.1.0
+2 info using node@v23.8.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.npmrc
+5 silly config load:file:/Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.home/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm run build
+8 verbose argv "run" "build"
+9 verbose logfile logs-max:10 dir:/Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.home/.npm/_logs/2025-11-28T15_26_21_863Z-
+10 verbose logfile /Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed/.home/.npm/_logs/2025-11-28T15_26_21_863Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose cwd /Users/mohammedvepari/Documents/Algoma University/Fall 2025/COSC 4086/move-y-splash-fixed
+14 verbose os Darwin 25.1.0
+15 verbose node v23.8.0
+16 verbose npm  v11.1.0
+17 verbose exit 0
+18 info ok

@@ -1,0 +1,20 @@
+{
+  "headers": {
+    "etag": "\"d79b2a0a7b26c22c21f30cad5140f453-ssl-df\"",
+    "vary": "Accept-Encoding",
+    "date": "Fri, 28 Nov 2025 14:37:51 GMT",
+    "accept-ranges": "bytes",
+    "server": "Netlify",
+    "cache-status": "\"Netlify Edge\"; hit",
+    "x-nf-request-id": "01KB5EC8Q9ZR1PT6W7S9NT8KHW",
+    "age": "16416",
+    "content-type": "application/typescript; charset=utf-8",
+    "cache-control": "public,max-age=0,must-revalidate",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+  },
+  "url": "https://edge.netlify.com/bootstrap/context.ts",
+  "now": {
+    "secs_since_epoch": 1764340671,
+    "nanos_since_epoch": 212912000
+  }
+}
