@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20.17.0"
+  NETLIFY_NEXT_PLUGIN_SKIP = "1"
+
+[[plugins]]
+  package = "@netlify/next-runtime"
+
+[dev]
+  command = "npm run dev"
+  targetPort = 3000
+  port = 8888
